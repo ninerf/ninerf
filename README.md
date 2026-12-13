@@ -15,7 +15,7 @@
 <br/><br/>
 
 <!-- PROJECTS-START -->
-`plane mcp rs` · `WindscribeWatchdog` · `NTFS C` · `Ghalamro showcase`
+`3dvista go mcp` · `chrome devtools mcp` · `Windows MCP` · `mcp 3dvista` · `plane mcp rs` · `WindscribeWatchdog`
 <!-- PROJECTS-END -->
 
 <br/><br/>
