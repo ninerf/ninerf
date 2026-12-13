@@ -15,7 +15,7 @@
 <br/><br/>
 
 <!-- PROJECTS-START -->
-`3dvista go mcp` · `chrome devtools mcp` · `Windows MCP` · `mcp 3dvista` · `plane mcp rs` · `WindscribeWatchdog`
+`VPN Watchdog` · `3dvista go mcp` · `chrome devtools mcp` · `Windows MCP` · `mcp 3dvista` · `plane mcp rs`
 <!-- PROJECTS-END -->
 
 <br/><br/>
