@@ -15,7 +15,7 @@
 <br/><br/>
 
 <!-- PROJECTS-START -->
-`ava persian asr` · `VPN Watchdog` · `3dvista go mcp` · `chrome devtools mcp` · `Windows MCP` · `mcp 3dvista`
+`euphline` · `VPN Watchdog` · `3dvista go mcp` · `chrome devtools mcp` · `Windows MCP` · `mcp 3dvista`
 <!-- PROJECTS-END -->
 
 <br/><br/>
