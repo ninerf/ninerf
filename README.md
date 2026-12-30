@@ -15,7 +15,7 @@
 <br/><br/>
 
 <!-- PROJECTS-START -->
-`iFlow` · `euphline` · `VPN Watchdog` · `3dvista go mcp` · `chrome devtools mcp` · `Windows MCP`
+`t3 code shortcuts` · `iFlow` · `euphline` · `VPN Watchdog` · `3dvista go mcp` · `chrome devtools mcp`
 <!-- PROJECTS-END -->
 
 <br/><br/>
